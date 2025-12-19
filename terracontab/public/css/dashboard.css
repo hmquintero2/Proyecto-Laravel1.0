@@ -1,0 +1,136 @@
+.dash-body{
+  min-height: 100vh;
+  display: flex;
+  background: #eef7f3;
+}
+
+/* Sidebar desktop */
+.dash-sidebar{
+  width: 260px;
+  background: #0e6551;
+  color: #fff;
+  padding: 18px 14px;
+  flex-direction: column;
+  border-top-right-radius: 28px;
+  border-bottom-right-radius: 28px;
+}
+
+.sidebar-header{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding: 6px 6px 18px;
+}
+
+.sidebar-logo{
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #fff;
+  color:#0e6551;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight: 800;
+}
+
+.sidebar-title{
+  font-weight: 700;
+}
+
+.sidebar-menu{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin-top: 10px;
+}
+
+.sidebar-link{
+  color:#fff;
+  text-decoration:none;
+  padding:10px 12px;
+  border-radius: 18px;
+  display:block;
+}
+
+.sidebar-link.active,
+.sidebar-link:hover{
+  background: rgba(255,255,255,.14);
+}
+
+/* Main */
+.dash-main{
+  flex: 1;
+  min-width: 0;
+}
+
+/* Topbar */
+.topbar{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding: 14px 16px;
+}
+
+.topbar-user{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.user-avatar{
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+/* Cards */
+.dash-content{
+  padding-bottom: 18px;
+}
+
+.dash-card{
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+}
+
+.analytics-btn{
+  border:0;
+  background: rgba(14,101,81,.12);
+  color:#0e6551;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+/* Offcanvas colors */
+.dash-offcanvas{
+  background:#0e6551;
+  color:#fff;
+}
+.dash-offcanvas .btn-close{
+  filter: invert(1);
+}
+
+/* Responsive tweaks */
+@media (max-width: 991.98px){
+  .dash-body{
+    display:block;
+  }
+  /* ✅ Evita overlays bloqueando clicks */
+.dash-main, .dash-content, .card, .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+.dash-sidebar, .topbar {
+  position: relative;
+  z-index: 5;
+}
+
+/* ✅ asegura clicks */
+a, button, input, select, textarea {
+  pointer-events: auto !important;
+}
+
+}
